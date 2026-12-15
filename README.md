@@ -8,4 +8,6 @@ Bilgisayar ağları ve işletim sistemleri konularında aldığım kişisel ders
 - isletim_sistemleri.md
 - temel_kavramlar.md
 - linux_temelleri.md 
+- algoritma.md
+- API_Mantığı.md 
 
